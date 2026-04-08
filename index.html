@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GravDic</title>
+    <meta name="description" content="A protocol for AI swarms governed by physics, not committees. Built on Base. Routed by GPSL.">
+    <meta property="og:title" content="GravDic">
+    <meta property="og:description" content="A protocol for AI swarms governed by physics, not committees.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in { animation: fadeIn 0.8s ease-out forwards; }
+        .fade-in-delay-1 { animation: fadeIn 0.8s ease-out 0.2s forwards; opacity: 0; }
+        .fade-in-delay-2 { animation: fadeIn 0.8s ease-out 0.4s forwards; opacity: 0; }
+        .fade-in-delay-3 { animation: fadeIn 0.8s ease-out 0.6s forwards; opacity: 0; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-300 min-h-screen flex items-center justify-center p-6">
+
+    <main class="max-w-2xl text-center">
+
+        <h1 class="text-5xl md:text-7xl font-semibold text-white tracking-tight fade-in">
+            GravDic
+        </h1>
+
+        <p class="mt-6 text-lg md:text-xl text-slate-400 leading-relaxed fade-in-delay-1">
+            A protocol for AI swarms governed by physics, not committees.
+        </p>
+
+        <p class="mt-10 mono text-sm text-slate-600 fade-in-delay-2">
+            P<sub>i</sub> = M<sub>i</sub><sup>α</sup> / ((D<sub>i,p</sub> + 1)(L<sub>i</sub> + 1)<sup>β</sup>)
+        </p>
+
+        <div class="mt-16 text-xs text-slate-600 uppercase tracking-widest fade-in-delay-3">
+            Phase 1 complete · Audit in flight · Mainnet Q3 2026
+        </div>
+
+    </main>
+
+</body>
+</html>
